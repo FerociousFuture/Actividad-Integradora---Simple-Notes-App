@@ -1,2 +1,2 @@
-# Actividad-Integradora---Simple-Notes-App
-# Actividad-Integradora---Simple-Notes-App
+Xalanda Coyolt Karina Arlet
+Lopez Castillo Haziel
